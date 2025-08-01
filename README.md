@@ -1,33 +1,53 @@
 # Saucedemo_Assessment
 Automated Test Suite Development Assignment
 
-1. Setup Instructions
-Install Node.js
-Make sure Node.js is installed. You can check by running:
-node -v
-Install dependencies
-In the project root, run:
-npm install
-Install Playwright browsers (if not already done):
-npx playwright install
+##  Setup Instructions
 
+1. **Install Node.js**  
+   Confirm Node.js is installed:
+   ```bash
+   node -v
+   ```
 
-2. To run all tests, use:
+2. **Install dependencies**  
+   From the root folder:
+   ```bash
+   npm install
+   ```
 
+3. **Install Playwright browsers:**
+   ```bash
+   npx playwright install
+   ```
+
+---
+
+##  Running the Test Suite
+
+To run all tests:
+```bash
 npx playwright test
-To run a specific test file like checkoutTest.spec.js:
+```
 
+To run a specific test:
+```bash
 npx playwright test tests/checkoutTest.spec.js
-To view results with the Playwright HTML reporter:
+```
 
+To open the HTML report after running tests:
+```bash
 npx playwright show-report
+```
 
-3. Test Flow (checkoutTest.spec.js)
-Launches saucedemo.com
-Logs in as a test user
-Adds 3 random items to the cart
-Logs each selected item and price to console
-Proceeds to checkout
-Verifies that all selected items are shown correctly in the checkout summary
-Completes checkout
-Verifies success message: "Thank you for your order!"
+---
+
+##  Test Flow (checkoutTest.spec.js)
+
+- Navigates to SauceDemo
+- Logs in using test credentials
+- Adds 3 random items to cart
+- Logs selected item names and prices to console
+- Proceeds to checkout
+- Verifies all selected items are shown in checkout summary
+- Completes checkout
+- Verifies success message: **"Thank you for your order!"**
